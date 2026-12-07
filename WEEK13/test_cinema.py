@@ -27,4 +27,10 @@ class TestTicketPrice(unittest.TestCase):
     def test_age_65(self):
         self.assertEqual (ticket_price (65), 675)
 
+def can_book(seats_left, wanted):
+    return wanted <= seats_left
+
+class TestCanBook(unittest.TestCase):
+
+
 unittest.main()
